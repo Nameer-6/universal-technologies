@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
-import { CONTACT_EMAIL, PRIMARY_CTA, services } from '../data'
+import { CLUTCH_REVIEW_LINK, CONTACT_EMAIL, PRIMARY_CTA, services } from '../data'
 import { companyFacts } from '../companyFacts'
 import { useTheme } from '../hooks/useTheme'
 import { SITE_URL } from './Seo'
@@ -252,6 +252,9 @@ export function Layout() {
                   {profile.label}
                 </a>
               ))}
+              <a href={CLUTCH_REVIEW_LINK.url} target="_blank" rel="noopener noreferrer">
+                {CLUTCH_REVIEW_LINK.label}
+              </a>
             </div>
           </div>
         </div>

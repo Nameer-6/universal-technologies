@@ -1,4 +1,5 @@
 import { companyFacts } from '../companyFacts'
+import { CLUTCH_REVIEW_LINK } from '../data'
 
 // Label and icon for each known profile host; links come from companyFacts.profiles,
 // the same list used for Organization `sameAs`.
@@ -31,7 +32,7 @@ type Props = {
 }
 
 export function SocialLinks({ variant = 'buttons', className = '' }: Props) {
-  if (socialProfiles.length === 0) return null
+  if (variant === 'icons' && socialProfiles.length === 0) return null
   return (
     <div className={`social-links social-links-${variant} ${className}`.trim()}>
       {socialProfiles.map((profile) => (
@@ -48,6 +49,11 @@ export function SocialLinks({ variant = 'buttons', className = '' }: Props) {
           {variant === 'buttons' && <span>{profile.cta}</span>}
         </a>
       ))}
+      {variant === 'buttons' && (
+        <a href={CLUTCH_REVIEW_LINK.url} target="_blank" rel="noopener noreferrer">
+          {CLUTCH_REVIEW_LINK.label}
+        </a>
+      )}
     </div>
   )
 }
