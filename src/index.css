@@ -2022,6 +2022,38 @@ button {
   color: #fff;
 }
 
+.footer .footer-clutch-review {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 0.6rem;
+  font-size: 0.8rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.footer-clutch-review img {
+  display: block;
+  width: auto;
+  height: 20px;
+}
+
+.footer .footer-clutch-review:hover,
+.footer .footer-clutch-review:focus-visible {
+  border-color: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.footer-clutch-review:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;

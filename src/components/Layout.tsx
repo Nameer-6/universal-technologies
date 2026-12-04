@@ -252,8 +252,15 @@ export function Layout() {
                   {profile.label}
                 </a>
               ))}
-              <a href={CLUTCH_REVIEW_LINK.url} target="_blank" rel="noopener noreferrer">
-                {CLUTCH_REVIEW_LINK.label}
+              <a
+                className="footer-clutch-review"
+                href={CLUTCH_REVIEW_LINK.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={CLUTCH_REVIEW_LINK.label}
+              >
+                <img src="/clutch-wordmark.png" alt="" width={1690} height={479} />
+                <span>Leave a review</span>
               </a>
             </div>
           </div>
