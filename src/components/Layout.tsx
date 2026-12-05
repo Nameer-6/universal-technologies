@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion'
 import { Helmet } from 'react-helmet-async'
-import { CLUTCH_REVIEW_LINK, CONTACT_EMAIL, PRIMARY_CTA, services } from '../data'
+import { CLUTCH_PROFILE_LINK, CONTACT_EMAIL, PRIMARY_CTA, services } from '../data'
 import { companyFacts } from '../companyFacts'
 import { useTheme } from '../hooks/useTheme'
 import { SITE_URL } from './Seo'
@@ -254,13 +254,18 @@ export function Layout() {
               ))}
               <a
                 className="footer-clutch-review"
-                href={CLUTCH_REVIEW_LINK.url}
+                href={CLUTCH_PROFILE_LINK.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={CLUTCH_REVIEW_LINK.label}
+                aria-label={CLUTCH_PROFILE_LINK.label}
               >
-                <img src="/clutch-wordmark.png" alt="" width={1690} height={479} />
-                <span>Leave a review</span>
+                <span className="footer-clutch-brand">Clutch</span>
+                <span className="footer-clutch-details">
+                  <span className="footer-clutch-stars" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </span>
+                  <span className="footer-clutch-rating">(5.0) based on 11 reviews</span>
+                </span>
               </a>
             </div>
           </div>
