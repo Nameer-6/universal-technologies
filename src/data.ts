@@ -12,10 +12,6 @@ export const CLUTCH_REVIEW_LINK = {
   url: 'https://review.clutch.co/review?provider_id=2726778',
   label: 'Leave a review on Clutch',
 }
-export const CLUTCH_PROFILE_LINK = {
-  url: 'https://clutch.co/profile/universal-technologies-0',
-  label: 'View Universal Technologies on Clutch',
-}
 
 /** The one approved response-time promise. Use it everywhere a reply time is stated. */
 export const RESPONSE_PROMISE = 'within 4 working hours'
