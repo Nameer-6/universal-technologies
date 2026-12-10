@@ -7,7 +7,6 @@ import { companyFacts } from '../companyFacts'
 import { useTheme } from '../hooks/useTheme'
 import { SITE_URL } from './Seo'
 import { SocialLinks, socialProfiles } from './SocialLinks'
-import { ClutchReviewWidget } from './ClutchReviewWidget'
 
 const { legalEntity, foundedYear, headquarters, profiles, telephone } = companyFacts
 
@@ -253,7 +252,6 @@ export function Layout() {
                   {profile.label}
                 </a>
               ))}
-              <ClutchReviewWidget />
             </div>
           </div>
         </div>
